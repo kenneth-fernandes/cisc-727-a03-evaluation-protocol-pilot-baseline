@@ -1,0 +1,4 @@
+strategy,fa_relative_speedup_pct
+Single GPU,-2.6326
+DDP,1.0104
+FSDP,-0.0646

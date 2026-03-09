@@ -1,0 +1,10 @@
+run_id,description,median_time_per_step_s,throughput_samples_s,speedup_vs_r1,scaling_efficiency,final_loss
+R1,"Single GPU, Standard Attention",0.035,1828.56,1.0,1.0,2.236212
+R2,"Single GPU, FlashAttention",0.035922,1781.66,0.9743,0.9743,2.236212
+R3,"DDP, Standard Attention",0.059752,2142.19,0.5858,0.2929,1.715891
+R4,"DDP, FlashAttention",0.059148,2164.05,0.5917,0.2959,1.715891
+R5,"FSDP, Standard Attention",0.058842,2175.32,0.5948,0.2974,1.736435
+R6,"FSDP, FlashAttention",0.05888,2173.91,0.5944,0.2972,1.736435
+R7,"DDP, FlashAttention + AMP",0.064683,1978.87,0.5411,0.2706,1.73278
+R8,"DDP, FlashAttention + Overlap",0.059109,2165.5,0.5921,0.2961,1.715891
+R9,"DDP, FlashAttention + AMP + Overlap",0.064397,1987.67,0.5435,0.2718,1.73278
