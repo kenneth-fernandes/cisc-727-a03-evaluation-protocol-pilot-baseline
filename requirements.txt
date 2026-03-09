@@ -1,0 +1,7 @@
+# Kaggle Notebook Environment (GPU T4 x2)
+# These packages are pre-installed on Kaggle; listed for reproducibility.
+torch>=2.9.0
+torchvision>=0.20.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
