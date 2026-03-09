@@ -1,0 +1,24 @@
+#,Tool,Purpose,What Was Verified
+1,Claude Code,Understand A03 assignment requirements and identify deliverables,Reviewed full assignment spec and rubric manually
+2,Claude Code,Scaffold project directory structure (README configs docs results notebook),Verified file structure matches assignment repo requirements
+3,Claude Code,Determine GPU requirements and evaluate platform options (Kaggle vs Colab),Confirmed Kaggle offers 2x T4 GPUs; validated against assignment hardware needs
+4,Claude Code,Restructure project for Kaggle workflow (remove local src/ update README),Verified simplified structure aligns with Kaggle notebook-based workflow
+5,Claude Code,Generate step-by-step execution plan bridging A02 gap to A03 deliverables,Cross-checked plan against rubric criteria and A02 literature review content
+6,Claude Code,Clarify final list of deliverables and local repo structure,Verified against assignment submission requirements
+7,Claude Code,Convert AI usage log from markdown to CSV format,Verified CSV structure is valid
+8,Claude Code,Explain parallelization strategies (DDP/Model/Pipeline/FSDP) with simple examples and A02 fit,Reviewed explanations against A02 literature review and assignment requirements
+9,Claude Code,Recommend compute-side and comm-side optimizations based on A02 gap,Verified AMP and overlap compute/comm connect to FlashAttention IO-aware research
+10,Claude Code,Draft full evaluation protocol (hypothesis + baselines + run plan + ablations + threats),Cross-checked against rubric criteria and A02 gap/novelty statement
+11,Claude Code,Generate config YAML files (base + R1–R9) for each run in the run plan,Verified configs match run plan table parameters
+12,Claude Code,Convert evaluation protocol to LaTeX for PDF generation,Verified LaTeX compiles and matches markdown content
+13,Claude Code,Organize docs into subdirectories (evaluation_protocol/ and proposal_seed/),Verified file moves completed correctly
+14,Claude Code,Draft proposal seed (problem + novelty + method + evaluation plan + ARE-II next steps),Cross-checked against A02 gap and evaluation protocol
+15,Claude Code,Convert proposal seed to LaTeX for PDF generation,Verified LaTeX matches markdown content
+16,Claude Code,Build full Kaggle notebook with ViT-Small model + DDP/FSDP training + 9 runs + 4 plots,Reviewed code for correctness; will verify on Kaggle runtime
+17,Claude Code,Fix total_mem AttributeError (PyTorch 2.9 uses total_memory),Verified fix resolves error on Kaggle
+18,Claude Code,Fix mp.spawn pickling error — restructured DDP/FSDP to use torchrun via subprocess,Verified runs complete successfully on Kaggle
+19,Claude Code,Fix deprecated APIs (sdp_kernel → sdpa_kernel and GradScaler),Verified no deprecation warnings on PyTorch 2.9
+20,Claude Code,Update README with detailed Kaggle execution instructions and repo structure,Verified instructions match actual Kaggle workflow
+21,Claude Code,Write Results Interpretation based on actual Kaggle experiment data,Cross-checked interpretation against hypothesis and PCAM/Work-Depth predictions
+22,Claude Code,Complete Protocol Compliance table based on executed runs,Verified all 9 requirements met per evaluation protocol
+23,Claude Code,Update proposal seed with pilot findings (negative result and sequence length limitation) and refined ARE-II plan,Cross-checked updates against actual results data and A02 literature review
