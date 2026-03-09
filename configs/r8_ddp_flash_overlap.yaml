@@ -1,0 +1,15 @@
+# R8: DDP + FlashAttention + Overlap Compute/Comm
+# Reference: base.yaml for shared parameters
+
+parallelization:
+  strategy: ddp
+  num_gpus: 2
+
+attention:
+  backend: flash  # FlashAttention via SDPA
+
+optimizations:
+  amp: false
+  overlap_comm: true  # overlap gradient all-reduce with backward pass
+
+precision: fp32

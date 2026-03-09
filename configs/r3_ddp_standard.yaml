@@ -1,0 +1,15 @@
+# R3: DDP + Standard Attention
+# Reference: base.yaml for shared parameters
+
+parallelization:
+  strategy: ddp
+  num_gpus: 2
+
+attention:
+  backend: math  # standard PyTorch attention
+
+optimizations:
+  amp: false
+  overlap_comm: false
+
+precision: fp32

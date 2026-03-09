@@ -1,0 +1,15 @@
+# R1: Single GPU + Standard Attention (Absolute Baseline)
+# Reference: base.yaml for shared parameters
+
+parallelization:
+  strategy: none
+  num_gpus: 1
+
+attention:
+  backend: math  # standard PyTorch attention
+
+optimizations:
+  amp: false
+  overlap_comm: false
+
+precision: fp32

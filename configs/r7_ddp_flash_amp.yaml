@@ -1,0 +1,15 @@
+# R7: DDP + FlashAttention + AMP
+# Reference: base.yaml for shared parameters
+
+parallelization:
+  strategy: ddp
+  num_gpus: 2
+
+attention:
+  backend: flash  # FlashAttention via SDPA
+
+optimizations:
+  amp: true
+  overlap_comm: false
+
+precision: fp16  # via torch.autocast

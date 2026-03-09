@@ -1,0 +1,15 @@
+# R4: DDP + FlashAttention
+# Reference: base.yaml for shared parameters
+
+parallelization:
+  strategy: ddp
+  num_gpus: 2
+
+attention:
+  backend: flash  # FlashAttention via SDPA
+
+optimizations:
+  amp: false
+  overlap_comm: false
+
+precision: fp32

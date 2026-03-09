@@ -1,0 +1,15 @@
+# R2: Single GPU + FlashAttention
+# Reference: base.yaml for shared parameters
+
+parallelization:
+  strategy: none
+  num_gpus: 1
+
+attention:
+  backend: flash  # FlashAttention via SDPA
+
+optimizations:
+  amp: false
+  overlap_comm: false
+
+precision: fp32
